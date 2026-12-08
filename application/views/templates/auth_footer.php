@@ -1,11 +1,11 @@
 <style>
-    .responsive2 {
+    /* .responsive2 {
         width: 50%;
         position: relative;
         top: 50%;
         left: 50%;
         transform: translate(-50%, -50%);
-    }
+    } */
 
     #shadow {
         filter: drop-shadow(5px 5px 6px #000000);
@@ -15,7 +15,7 @@
 </style>
 <div class="col-lg-7 d-none d-lg-block">
     <div id="auth-right">
-        <img src="<?= base_url('assets/'); ?>images/logo/Logo-BPPKAD.svg" alt="BPPKAD" id="shadow" class="responsive2">
+        <img src="<?= base_url('assets/'); ?>images/logo/alun-alun-trunojoyo.svg" alt="BPPKAD" id="shadow" class="responsive2">
     </div>
 </div>
 </div>
